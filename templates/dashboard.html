@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CyberVuln AI</title>
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="/static/css/cyber-ui.css">
+</head>
+<body>
+    <canvas id="matrix"></canvas>
+    <div class="container">
+        <header>
+            <h1>🔥 CYBERVULN AI</h1>
+            <p>ML-Powered Vulnerability Scanner</p>
+        </header>
+        
+        <div class="scan-box">
+            <input id="url" placeholder="https://target.com" type="url">
+            <button onclick="scan()">🚀 SCAN NOW</button>
+        </div>
+        
+        <div id="status" class="status">Ready</div>
+        
+        <div class="stats">
+            <div class="stat">
+                <span id="risk">0</span>
+                <span>AI Risk Score</span>
+            </div>
+            <div class="stat">
+                <span id="count">0</span>
+                <span>Vulnerabilities</span>
+            </div>
+        </div>
+        
+        <div id="results" class="results"></div>
+    </div>
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
